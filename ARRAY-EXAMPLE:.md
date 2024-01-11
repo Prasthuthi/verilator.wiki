@@ -1,4 +1,4 @@
-Dynamic Array:
+## Dynamic Array:
 
 ``` SV
                                           
@@ -28,13 +28,13 @@ module dynamic_array;
 endmodule : dynamic_array
 
 ``` 
-Output:
+### Output:
 
 ![dynamic_array_output](https://github.com/Prasthuthi/verilator/assets/126679863/9fdbf784-e39f-43f7-8512-8aebfdd4a47e)
 
-Associative array:
+## Associative array:
 
-Error code:
+### Error code:
 
 ``` SV
 
@@ -117,11 +117,16 @@ module associative_method();
 endmodule : associative_method
 
 ``` 
-Error:
+On running the above code we get the errors as methods of associative array returns int type which is 32 bit whereas “if” condition expects 1 bit, verilator does not support truncating and appending additional bits when there is a change in data size.
+
+This error can be cleared by performing static casting to bit within the logical operator “if”. i.e.,   if(bit'(abc.exists ("vadodara")))
+
+
+### Error:
 
 ![associative_array_error](https://github.com/Prasthuthi/verilator/assets/126679863/8f811e4e-b5f3-45dd-b475-324a343043a3)
 
-Without error code:
+### Without error code:
 
 ``` SV
 
@@ -205,12 +210,12 @@ endmodule : associative_method
 
 ``` 
 
-Output:
+### Output:
 
 ![associative_array_output](https://github.com/Prasthuthi/verilator/assets/126679863/7ba0a47c-8a63-4135-aa43-efe165fc135f)
 
 
-Queue:
+## Queue:
 
 
 ``` SV
@@ -248,7 +253,7 @@ endmodule:queue_data
 
 ``` 
 
-Output:
+### Output:
 
 ![queue_output](https://github.com/Prasthuthi/verilator/assets/126679863/94d19275-9dd6-4356-9056-3beef09741eb)
 
