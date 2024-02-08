@@ -27,4 +27,13 @@ to double precision format before storing them in the register.
 
 ![floating](https://github.com/Prasthuthi/verilator/assets/126679863/39c0019f-dd15-4a15-a33e-3a12589626d2)
 
+### Condition Register(CR):
+
+The condition register (CR) is a 32-bit register that reflects the result of certain operations
+and provides a mechanism for testing and branching. The bits in the CR are grouped into
+eight 4-bit fields, CR0–CR7.
+
+![cr](https://github.com/Prasthuthi/verilator/assets/126679863/93f60ef1-1a11-4425-80e7-6c3401d326dd)
+
+
 
