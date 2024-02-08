@@ -35,5 +35,13 @@ eight 4-bit fields, CR0–CR7.
 
 ![cr](https://github.com/Prasthuthi/verilator/assets/126679863/93f60ef1-1a11-4425-80e7-6c3401d326dd)
 
+|Bit|Description|
+|-----|--------|
+|0    |[Less than(LT)—This bit is set when the result is negative.]|
+|1    |[Greater than(GT)—This bit is set when the result is positive (and not zero).]|
+|2    |[Equal (EQ)—This bit is set when the result is zero.]|
+|3    |[Summary overflow (SO)—This is a copy of the final state of XER[SO] at the completion of the instruction.]|
+
+
 
 
